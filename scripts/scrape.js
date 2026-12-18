@@ -19,86 +19,86 @@ function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
 const SEARCH_GROUPS = [
   {
     title:  "Cake House - Fig Farms - 3.5g",
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bbrand%5D%5B%5D=Fig%20Farms&filters%5Bavailable_weights%5D%5B%5D=eighth%20ounce",
-    store:  "Cake House", brand: "Fig Farms", weight: "3.5g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=3.5&brand=Fig%20Farms",
+    store:  "Cake House", brand: "Fig Farms", weight: "3.5g", platform: "cakehouse",
   },
   {
     title:  "Cake House - 3C Farms - 3.5g",
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bavailable_weights%5D%5B%5D=eighth%20ounce&filters%5Bbrand%5D%5B%5D=3C%20Farms",
-    store:  "Cake House", brand: "3C Farms", weight: "3.5g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=3.5&brand=3C%20Farms",
+    store:  "Cake House", brand: "3C Farms", weight: "3.5g", platform: "cakehouse",
   },
   {
     title:  "Cake House - Cam - 3.5g",
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bavailable_weights%5D%5B%5D=eighth%20ounce&filters%5Bbrand%5D%5B%5D=CAM",
-    store:  "Cake House", brand: "Cam", weight: "3.5g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=3.5&brand=CAM",
+    store:  "Cake House", brand: "Cam", weight: "3.5g", platform: "cakehouse",
   },
   {
     title:  "Cake House - Cam - 7g",
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bavailable_weights%5D%5B%5D=quarter%20ounce&filters%5Bbrand%5D%5B%5D=CAM",
-    store:  "Cake House", brand: "Cam", weight: "7g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=7&brand=CAM",
+    store:  "Cake House", brand: "Cam", weight: "7g", platform: "cakehouse",
   },
   {
     title:  "Cake House - Cam - 14g",
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bavailable_weights%5D%5B%5D=half%20ounce&filters%5Bbrand%5D%5B%5D=CAM",
-    store:  "Cake House", brand: "Cam", weight: "14g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=14&brand=CAM",
+    store:  "Cake House", brand: "Cam", weight: "14g", platform: "cakehouse",
   },
   {
     title:  "Cake House - Cream of the Crop - 3.5g",
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bavailable_weights%5D%5B%5D=eighth%20ounce&filters%5Bbrand%5D%5B%5D=Cream%20of%20the%20Crop",
-    store:  "Cake House", brand: "Cream of the Crop", weight: "3.5g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=3.5&brand=Cream%20of%20the%20Crop",
+    store:  "Cake House", brand: "Cream of the Crop", weight: "3.5g", platform: "cakehouse",
   },
   {
     title:  "Cake House - Green Dragon - 3.5g",
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bavailable_weights%5D%5B%5D=eighth%20ounce&filters%5Bbrand%5D%5B%5D=Green%20Dragon",
-    store:  "Cake House", brand: "Green Dragon", weight: "3.5g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=3.5&brand=Green%20Dragon",
+    store:  "Cake House", brand: "Green Dragon", weight: "3.5g", platform: "cakehouse",
   },
   {
     title:  "Cake House - Maven - 3.5g",
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bavailable_weights%5D%5B%5D=eighth%20ounce&filters%5Bbrand%5D%5B%5D=Maven",
-    store:  "Cake House", brand: "Maven", weight: "3.5g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=3.5&brand=Maven",
+    store:  "Cake House", brand: "Maven", weight: "3.5g", platform: "cakehouse",
   },
   {
     title:  "Cake House - Pure Beauty - 3.5g",
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bavailable_weights%5D%5B%5D=eighth%20ounce&filters%5Bbrand%5D%5B%5D=Pure%20Beauty",
-    store:  "Cake House", brand: "Pure Beauty", weight: "3.5g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=3.5&brand=Pure%20Beauty",
+    store:  "Cake House", brand: "Pure Beauty", weight: "3.5g", platform: "cakehouse",
   },
   {
     title:  "Cake House - Seed Junky Genetics - 3.5g",
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bavailable_weights%5D%5B%5D=eighth%20ounce&filters%5Bbrand%5D%5B%5D=Seed%20Junky%20Genetics",
-    store:  "Cake House", brand: "Seed Junky Genetics", weight: "3.5g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=3.5&brand=Seed%20Junky%20Genetics",
+    store:  "Cake House", brand: "Seed Junky Genetics", weight: "3.5g", platform: "cakehouse",
   },
   {
     title:  "Cake House - Seed Junky Genetics - 7g",
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bbrand%5D%5B%5D=Seed%20Junky%20Genetics&filters%5Bavailable_weights%5D%5B%5D=quarter%20ounce",
-    store:  "Cake House", brand: "Seed Junky Genetics", weight: "7g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=7&brand=Seed%20Junky%20Genetics",
+    store:  "Cake House", brand: "Seed Junky Genetics", weight: "7g", platform: "cakehouse",
   },
   {
     title:  "Cake House - Seed Junky Genetics - 14g",
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bbrand%5D%5B%5D=Seed%20Junky%20Genetics&filters%5Bavailable_weights%5D%5B%5D=half%20ounce",
-    store:  "Cake House", brand: "Seed Junky Genetics", weight: "14g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=14&brand=Seed%20Junky%20Genetics",
+    store:  "Cake House", brand: "Seed Junky Genetics", weight: "14g", platform: "cakehouse",
   },
   {
     title:  "Cake House - Snowtill - 3.5g",
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bavailable_weights%5D%5B%5D=eighth%20ounce&filters%5Bbrand%5D%5B%5D=Snowtill",
-    store:  "Cake House", brand: "Snowtill", weight: "3.5g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=3.5&brand=Snowtill",
+    store:  "Cake House", brand: "Snowtill", weight: "3.5g", platform: "cakehouse",
   },
   {
     title:  "Cake House - Team Elite Genetics - 3.5g",
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bavailable_weights%5D%5B%5D=eighth%20ounce&filters%5Bbrand%5D%5B%5D=Team%20Elite%20Genetics",
-    store:  "Cake House", brand: "Team Elite Genetics", weight: "3.5g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=3.5&brand=Team%20Elite%20Genetics",
+    store:  "Cake House", brand: "Team Elite Genetics", weight: "3.5g", platform: "cakehouse",
   },
   {
     title:  "Cake House - UpNorth - 3.5g",
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bavailable_weights%5D%5B%5D=eighth%20ounce&filters%5Bbrand%5D%5B%5D=UpNorth%20Humboldt",
-    store:  "Cake House", brand: "UpNorth", weight: "3.5g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=3.5&brand=UpNorth%20Humboldt",
+    store:  "Cake House", brand: "UpNorth", weight: "3.5g", platform: "cakehouse",
   },
   {
     title:  "Cake House - Wizard Trees - 3.5g",
     // Using the iheartjane.com store-id URL rather than the cakehousecannabis.com
     // one also given — the latter relies on a store-selection cookie a headless
     // browser never has, which silently loaded the wrong location before.
-    url:    "https://www.iheartjane.com/stores/6524/the-cake-house-san-jose/menu/flower?filters%5Bavailable_weights%5D%5B%5D=eighth%20ounce&filters%5Bbrand%5D%5B%5D=Wizard%20Trees",
-    store:  "Cake House", brand: "Wizard Trees", weight: "3.5g", platform: "jane",
+    url:    "https://cakehousecannabis.com/order-weed/san-jose/flower?weight=3.5&brand=Wizard%20Trees",
+    store:  "Cake House", brand: "Wizard Trees", weight: "3.5g", platform: "cakehouse",
   },
   {
     title:  "Exotix - No Till Kings - 3.5g",
@@ -1288,6 +1288,147 @@ async function scrapeDutchieGroup(browser, group) {
   });
 }
 
+// ── Cake House (cakehousecannabis.com, replaced their iHeartJane menu) ────────
+// NOTE: written from a page-fetch summary, not from a captured DOM. Field
+// positions are therefore inferred; every group logs its first cards' raw
+// lines so the parsing can be corrected from real data.
+
+function extractCakeHouseCards() {
+  const anchors = [...document.querySelectorAll('a[href*="/product/"]')];
+  const byHref = new Map();
+  for (const a of anchors) {
+    const href = a.getAttribute("href") || "";
+    if (!byHref.has(href)) byHref.set(href, []);
+    byHref.get(href).push(a);
+  }
+  const results = [];
+  for (const [href, list] of byHref) {
+    const hrefOf = el => el.querySelectorAll ? new Set([...el.querySelectorAll('a[href*="/product/"]')].map(x => x.getAttribute("href"))) : new Set();
+    // climb to the largest ancestor that still contains only this one product
+    let container = list[0];
+    for (let i = 0; i < 8; i++) {
+      const parent = container.parentElement;
+      if (!parent || parent === document.body) break;
+      const hrefs = hrefOf(parent);
+      if (hrefs.size > 1) break;
+      container = parent;
+    }
+    const lines = [];
+    const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null);
+    let lastParent = null, buf = "";
+    const flush = () => { const t = buf.replace(/\s+/g, " ").trim(); if (t) lines.push(t); buf = ""; };
+    while (walker.nextNode()) {
+      const n = walker.currentNode;
+      if (n.parentElement !== lastParent) { flush(); lastParent = n.parentElement; }
+      buf += n.textContent;
+    }
+    flush();
+    const nameLink = [...container.querySelectorAll('a[href*="/product/"]')]
+      .map(x => (x.textContent || "").replace(/\s+/g, " ").trim()).sort((a, b) => b.length - a.length)[0] || "";
+    const brandLinkEl = [...container.querySelectorAll("a")].find(x => /\/order-weed\/[^/?#]+\?store=/.test(x.getAttribute("href") || ""));
+    const brandLink = brandLinkEl ? (brandLinkEl.textContent || "").replace(/\s+/g, " ").trim() : "";
+    results.push({ href, lines, nameLink, brandLink });
+  }
+  return results;
+}
+
+async function scrapeCakeHouseGroup(browser, group) {
+  console.log(`\n[CakeHouse] ${group.title}`);
+  const context = await browser.newContext({
+    userAgent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+  });
+  const page = await context.newPage();
+  await page.goto(group.url, { waitUntil: "domcontentloaded", timeout: 60000 });
+  await page.waitForLoadState("networkidle", { timeout: 8000 }).catch(() => {});
+  await sleep(3000);
+
+  const collected = new Map();
+  const merge = batch => { for (const c of batch) collected.set(c.href, c); };
+  merge(await page.evaluate(extractCakeHouseCards));
+  let pos = 0, iterations = 0;
+  let maxScroll = await page.evaluate(() => document.scrollingElement.scrollHeight);
+  while (pos <= maxScroll && iterations < 25) {
+    await page.evaluate(y => window.scrollTo(0, y), pos);
+    await sleep(400);
+    merge(await page.evaluate(extractCakeHouseCards));
+    maxScroll = Math.max(maxScroll, await page.evaluate(() => document.scrollingElement.scrollHeight));
+    pos += 800; iterations++;
+  }
+  const raw = Array.from(collected.values());
+  console.log(`  [CakeHouse] ${raw.length} product cards found in DOM across ${iterations} scroll steps`);
+
+  const declared = await page.evaluate(() => {
+    const m = (document.body.innerText || "").match(/(?:All\s+)?(\d+)\s+products?\b/i);
+    return m ? parseInt(m[1], 10) : null;
+  }).catch(() => null);
+  console.log(`  [CakeHouse] declared count on page: ${declared ?? "not found"}`);
+
+  if (raw.length === 0) {
+    const diag = await page.evaluate(() => ({
+      title: document.title, url: location.href,
+      productLinks: document.querySelectorAll('a[href*="/product/"]').length,
+      buttons: [...document.querySelectorAll("button")].slice(0, 12).map(b => (b.innerText || "").trim().slice(0, 40)),
+      body: (document.body?.innerText || "").replace(/\s+/g, " ").slice(0, 600),
+    })).catch(() => null);
+    if (diag) {
+      console.log(`  [CakeHouse] ZERO-CARD DIAG title=${JSON.stringify(diag.title)} url=${diag.url} productLinks=${diag.productLinks}`);
+      console.log(`  [CakeHouse] ZERO-CARD DIAG buttons=${JSON.stringify(diag.buttons)}`);
+      console.log(`  [CakeHouse] ZERO-CARD DIAG body=${JSON.stringify(diag.body)}`);
+    }
+  }
+  await context.close();
+
+  raw.slice(0, 3).forEach((c, i) => {
+    console.log(`  [CakeHouse] #${i} href=${c.href} brandLink=${JSON.stringify(c.brandLink)} nameLink=${JSON.stringify(c.nameLink)}`);
+    console.log(`  [CakeHouse] #${i} lines: ${JSON.stringify(c.lines)}`);
+  });
+
+  const norm = x => (x ?? "").toLowerCase().trim();
+  const targetBrand = norm(group.brand);
+  const brandOk = b => { const nb = norm(b); return !nb || nb.includes(targetBrand) || targetBrand.includes(nb); };
+  const targetG = parseWeightGrams(group.weight);
+  const out = [], dropped = [];
+  for (const c of raw) {
+    const idMatch = c.href.match(/\/product\/([0-9a-f-]{8,})/i);
+    const id = idMatch ? idMatch[1] : c.href;
+    const strain = (c.nameLink || "").replace(/\s+[\d.]+\s*g\s*$/i, "").trim();
+    if (!strain) { dropped.push(`${id} (no name)`); continue; }
+    if (!brandOk(c.brandLink)) { dropped.push(`${strain} (brand "${c.brandLink}")`); continue; }
+
+    const textLines = c.lines.filter(l => !/THC|CBD|%/i.test(l));
+    const weights = [];
+    for (const l of textLines) for (const m of l.matchAll(/(\d+(?:\.\d+)?)\s*g\b/gi)) weights.push(parseFloat(m[1]));
+    if (weights.length > 0 && targetG != null && !weights.some(w => Math.abs(w - targetG) < 0.01)) {
+      dropped.push(`${strain} (weights ${JSON.stringify(weights)})`); continue;
+    }
+    const priceMatch = c.lines.join(" ").match(/\$\s*([\d,]+(?:\.\d+)?)/);
+    const thcMatch = c.lines.join(" ").match(/THC\D*([\d.]+)/i);
+    const lineage = c.lines.find(l => /^(indica|sativa|hybrid|i\/s|s\/i|i\/h|s\/h|h\/i|h\/s)\b/i.test(l)) ?? "";
+    const weightG = targetG;
+    out.push({
+      source: "cakehouse-sj",
+      jane_product_id: `cakehouse-${id}`,
+      product_base_id: `cakehouse-${id}`,
+      brand: c.brandLink || group.brand,
+      strain, lineage: lineage.split(/\s/)[0] || "",
+      weight_grams: weightG,
+      weight_label: group.weight,
+      price: priceMatch ? parseFloat(priceMatch[1].replace(/,/g, "")) : null,
+      thc_pct: thcMatch ? parseFloat(thcMatch[1]) : null,
+      cbd_pct: null,
+      product_url: c.href.startsWith("http") ? c.href : `https://cakehousecannabis.com${c.href}`,
+      image_url: null,
+      search_group_title: group.title,
+    });
+  }
+  if (dropped.length) console.log(`  [CakeHouse] excluded ${dropped.length}: ${JSON.stringify(dropped.slice(0, 10))}`);
+  console.log(`  [CakeHouse] ${out.length} confirmed "${group.brand}" products`);
+  if (declared != null && declared !== out.length) {
+    console.log(`  [CakeHouse] WARNING: page declares ${declared} products but ${out.length} parsed`);
+  }
+  return out;
+}
+
 // ── Database ───────────────────────────────────────────────────────────────────
 
 async function upsertProduct(p) {
@@ -1389,6 +1530,7 @@ async function main() {
       const scrapeFn =
         group.platform === "meadow"  ? scrapeMeadowGroup :
         group.platform === "dutchie" ? scrapeDutchieGroup :
+        group.platform === "cakehouse" ? scrapeCakeHouseGroup :
         scrapeSearchGroup;
 
       if (group.splitByWeight) {
