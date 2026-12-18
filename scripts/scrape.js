@@ -1311,6 +1311,10 @@ function extractCakeHouseCards() {
       if (!parent || parent === document.body) break;
       const hrefs = hrefOf(parent);
       if (hrefs.size > 1) break;
+      // A lone product link (e.g. a single card on an otherwise empty page)
+      // would otherwise climb all the way to the page wrapper and swallow
+      // the header/footer text. A real card is only a few hundred chars.
+      if ((parent.textContent || "").length > 600) break;
       container = parent;
     }
     const lines = [];
@@ -1324,7 +1328,11 @@ function extractCakeHouseCards() {
     }
     flush();
     const nameLink = [...container.querySelectorAll('a[href*="/product/"]')]
-      .map(x => (x.textContent || "").replace(/\s+/g, " ").trim()).sort((a, b) => b.length - a.length)[0] || "";
+      .map(x => (x.textContent || "").replace(/\s+/g, " ").trim())
+      // the image link carries the "50% OFF" badge / "Only N left" note; those
+      // are not names (and can out-length short names like "GMO")
+      .filter(t => t && !/^\d+\s*%\s*off$/i.test(t) && !/^only\s+\d+\s+left$/i.test(t))
+      .sort((a, b) => b.length - a.length)[0] || "";
     const brandLinkEl = [...container.querySelectorAll("a")].find(x => /\/order-weed\/[^/?#]+\?store=/.test(x.getAttribute("href") || ""));
     const brandLink = brandLinkEl ? (brandLinkEl.textContent || "").replace(/\s+/g, " ").trim() : "";
     results.push({ href, lines, nameLink, brandLink });
